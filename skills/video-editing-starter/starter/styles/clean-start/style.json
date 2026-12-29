@@ -1,0 +1,13 @@
+{
+ "name": "clean-start",
+ "about": "plain and neutral: white captions, one orange accent, small punch-ins on the jump cuts",
+ "colors": {"ink": "#ffffff", "accent": "#ff7a1a", "ground": "#101010", "paper": "#f6f3ee", "paperink": "#141414"},
+ "fonts": {"main": "InterTight-Variable.ttf", "second": "Fraunces-Italic.woff2"},
+ "captions": {"show": "word", "words": 3, "size": 72, "weight": 760, "case": "said", "y": 0.6, "y_wide": 0.86, "width": 0.8, "box": null, "motion": "none"},
+ "camera": {"punch": 1.1, "punch_time": 0, "drift": 0.02, "move": 0.6},
+ "motion": {"in": "rise", "time": 0.45, "easeIn": "power3.out", "easeOut": "power2.in", "ease": "power3.inOut"},
+ "cuts": {"pause": 0.35},
+ "sound": {"music": null},
+ "start_layout": "full",
+ "layouts": {}
+}

@@ -1,0 +1,6 @@
+#!/bin/bash
+# edit <step> <project> ...   (see SKILL.md, or: edit help)
+D="$(cd "$(dirname "$0")" && pwd -P)"
+for P in "${REELS_PYTHON:-}" "$HOME/.cache/reels-edit/venv/bin/python"; do [ -n "$P" ] && [ -x "$P" ] && exec "$P" "$D/edit.py" "$@"; done
+[ "${1:-}" = help ] || [ -z "${1:-}" ] || echo "The Python parts are not installed yet: run ./install.sh from the video-editing-starter folder."
+exec python3 "$D/edit.py" "$@"

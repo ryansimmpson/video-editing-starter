@@ -1,0 +1,37 @@
+/* kit.css: the frame, the speaker, the captions, and a few plain parts. Colours and fonts come from style.json.
+   A style changes the look in style/extra.css, which loads after this file. */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:var(--W);height:var(--H);overflow:hidden;background:var(--ground);color:var(--ink);font-family:F-main;-webkit-font-smoothing:antialiased}
+#root{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:var(--ground)}
+#ground,#speaker,#scenes,#caps{position:absolute;inset:0}
+#ground{background:var(--ground)}
+#speaker{overflow:hidden}
+#plate{position:absolute;left:0;top:0;transform-origin:0 0}
+#plate video{position:absolute;left:0;top:0;width:100%;height:100%}
+.burn{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:screen;z-index:9}
+
+/* captions: one line or two, centred on the height set in style.json */
+#caps{z-index:5}
+.cap{position:absolute;left:50%;top:0;width:max-content;text-align:center;opacity:0;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+.cap .w{display:inline-block}
+.cap .hot{color:var(--accent)}
+
+/* parts for scenes.html. Give each a place with style="left:..;top:..;width:.." */
+.scene{position:absolute;inset:0}
+.at{position:absolute}
+.title{position:absolute;font-weight:760;letter-spacing:-.045em;line-height:.94;text-wrap:balance}
+.title i,.soft{font-family:F-second;font-style:italic;font-weight:400;letter-spacing:-.02em}
+.big{position:absolute;font-weight:800;letter-spacing:-.06em;line-height:.86;white-space:nowrap}
+.acc{color:var(--accent)}
+.card{position:absolute;background:var(--paper);color:var(--paperink);border-radius:28px;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.32)}
+.card>img,.card>video{display:block;width:100%;height:100%;object-fit:cover}
+.pad{padding:40px 44px}
+.tile{position:absolute;width:168px;height:168px;border-radius:40px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.tile img,.tile svg{width:62%;height:62%;object-fit:contain}
+.row{display:flex;align-items:center;gap:26px;font-weight:640;letter-spacing:-.03em;line-height:1.05}
+.tick{flex:none;width:58px;height:58px;border-radius:50%;background:var(--accent)}
+.tick path{fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.line{fill:none;stroke:var(--accent);stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+.bar{position:absolute;height:22px;border-radius:11px;background:color-mix(in srgb,var(--ink) 18%,transparent);overflow:hidden}
+.bar>u{position:absolute;inset:0;background:var(--accent);border-radius:11px;transform-origin:0 50%}
+.shade{position:absolute;inset:0;background:var(--ground);opacity:0}
